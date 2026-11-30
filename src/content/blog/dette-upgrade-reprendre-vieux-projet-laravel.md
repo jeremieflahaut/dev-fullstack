@@ -16,7 +16,7 @@ $ composer install
 Your requirements could not be resolved to an installable set of packages.
 
   Problem 1
-    - Root composer.json requires php ^8.1 but your php version (8.4.3)
+    - Root composer.json requires php ~8.1.0 but your php version (8.4.3)
       does not satisfy that requirement.
     - laravel/framework is locked to v10.12.0 and an update of this
       package was not requested.
